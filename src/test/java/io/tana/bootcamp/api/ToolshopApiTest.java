@@ -18,7 +18,7 @@ class ToolshopApiTest {
         given()
             .baseUri(BASE_URL)
         .when()
-            .get("/products")
+            .get("/product")
         .then()
             .statusCode(200)
             .body("total", greaterThan(0));
